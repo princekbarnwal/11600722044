@@ -1,0 +1,30 @@
+/* Additional component-specific styles can go here */
+.container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.form-group input:invalid {
+  border-color: #dc3545;
+}
+
+.url-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.2s;
+}
+
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+  
+  .card {
+    padding: 1rem;
+  }
+  
+  .stats-content {
+    margin: 1rem;
+    max-width: calc(100vw - 2rem);
+  }
+}
